@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instagram配信システム | レストラン オールヴォワール | 那須ミッドシティホテル</title>
+    <meta name="description" content="那須ミッドシティホテル レストランオールヴォワールのInstagram自動配信管理システム。ランチ・ディナー・宴会の投稿をかんたん管理。" />
+    <link rel="stylesheet" href="/app.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <div class="header-logo">🍽</div>
+        <div class="header-text">
+          <h1>レストラン オールヴォワール</h1>
+          <p class="sub">Restaurant Toutes Voiles — Instagram Publishing System</p>
+        </div>
+        <nav class="header-nav">
+          <a href="/review.html">📋 承認キュー</a>
+          <a href="https://www.nasu-midcity.jp/" target="_blank" rel="noopener">公式サイト ↗</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- ======================================================
+           📸 撮影ガイド
+           ====================================================== -->
+      <div class="guide-card section-gap animate-fade">
+        <div class="guide-header">
+          <span style="font-size:22px;">📸</span>
+          <h2>今日は何を撮る？ 撮影ガイド</h2>
+          <span class="badge">スタッフ必読</span>
+        </div>
+        <div class="guide-tabs">
+          <button class="guide-tab active" data-tab="lunch">🍽 ランチ</button>
+          <button class="guide-tab" data-tab="dinner">🌙 ディナー</button>
+          <button class="guide-tab" data-tab="banquet">🥂 宴会</button>
+          <button class="guide-tab" data-tab="tips">💡 撮影のコツ</button>
+        </div>
+
+        <!-- ランチ -->
+        <div class="guide-body">
+          <div class="guide-panel active" id="guide-lunch">
+            <table class="shoot-table">
+              <thead>
+                <tr>
+                  <th>優先度</th>
+                  <th>撮影対象</th>
+                  <th>ポイント</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><span class="priority-stars">★★★</span></td><td>🥗 新鮮野菜のブッフェ台</td><td>色とりどりの野菜がきれいに並んでいる様子</td></tr>
+                <tr><td><span class="priority-stars">★★★</span></td><td>🍝 選べる単品メイン料理（アップ）</td><td>出来たて熱々、ソースの美しさを強調</td></tr>
+                <tr><td><span class="priority-stars">★★☆</span></td><td>🥙 ブッフェサラダ盛り合わせ</td><td>お皿にカラフルに盛り付けた状態を斜めから</td></tr>
+                <tr><td><span class="priority-stars">★★☆</span></td><td>🍽 メイン＋ブッフェのセット全体</td><td>テーブルに並んだ豊かなランチ風景</td></tr>
+                <tr><td><span class="priority-stars">★☆☆</span></td><td>🍯 ブッフェ台のアップ</td><td>こだわりドレッシングやトッピング</td></tr>
+                <tr><td><span class="priority-stars">★☆☆</span></td><td>🌿 窓際の明るい席での食事風景</td><td>那須の自然光を浴びたさわやかな雰囲気</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- ディナー -->
+          <div class="guide-panel" id="guide-dinner">
+            <table class="shoot-table">
+              <thead>
+                <tr>
+                  <th>優先度</th>
+                  <th>撮影対象</th>
+                  <th>ポイント</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><span class="priority-stars">★★★</span></td><td>🍔 人気の洋食単品・メイン料理</td><td>ハンバーグやステーキの熱々感、ソースの艶</td></tr>
+                <tr><td><span class="priority-stars">★★★</span></td><td>🥗 おしゃれな居酒屋風おつまみ</td><td>バル風の盛り付け、みんなでつまめる大皿感</td></tr>
+                <tr><td><span class="priority-stars">★★☆</span></td><td>🍺 ビール・カクテル・各種ドリンク</td><td>冷えたグラスの結露や泡のフレッシュ感</td></tr>
+                <tr><td><span class="priority-stars">★★☆</span></td><td>🍽 充実のディナーセットメニュー</td><td>メイン・スープ・サラダの揃った豊かな配置</td></tr>
+                <tr><td><span class="priority-stars">★☆☆</span></td><td>✨ 落ち着いた夜の店内空間</td><td>暖色系の照明を活かしたおしゃれな雰囲気</td></tr>
+                <tr><td><span class="priority-stars">★☆☆</span></td><td>🍨 締めの一品やこだわりデザート</td><td>小皿やおつまみ感覚で楽しめるメニュー</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- 宴会 -->
+          <div class="guide-panel" id="guide-banquet">
+            <table class="shoot-table">
+              <thead>
+                <tr>
+                  <th>優先度</th>
+                  <th>撮影対象</th>
+                  <th>ポイント</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><span class="priority-stars">★★★</span></td><td>🌸 テーブルセッティング全景（人物なし）</td><td>開宴前の整った状態</td></tr>
+                <tr><td><span class="priority-stars">★★★</span></td><td>🥂 乾杯シーン（グラスのみ）</td><td>人物は映さずグラスの重なりを</td></tr>
+                <tr><td><span class="priority-stars">★★☆</span></td><td>🍽 コース料理（各皿を順番に）</td><td>提供順にストーリーで見せる</td></tr>
+                <tr><td><span class="priority-stars">★★☆</span></td><td>💐 会場装花・テーブルフラワー</td><td>季節感・特別感を演出</td></tr>
+                <tr><td><span class="priority-stars">★☆☆</span></td><td>🏛 会場全体（セッティング完了後）</td><td>収容規模・雰囲気が伝わる広角</td></tr>
+                <tr><td><span class="priority-stars">★☆☆</span></td><td>🌈 ビュッフェ台（立食の場合）</td><td>豊富さ・色彩感</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- 撮影のコツ -->
+          <div class="guide-panel" id="guide-tips">
+            <h3 style="font-size: 14px; font-weight: 700; color: var(--brand); margin: 0 0 10px;">💡 撮影のコツ</h3>
+            <ul class="tips-list">
+              <li>
+                <span class="tip-icon">📱</span>
+                <span>スマホは横向きより縦向き（Instagram正方形向け）</span>
+              </li>
+              <li>
+                <span class="tip-icon">☀️</span>
+                <span>自然光を活かす（窓際がベスト）</span>
+              </li>
+              <li>
+                <span class="tip-icon">🌿</span>
+                <span>葉物・花・木の実をアクセントに置く</span>
+              </li>
+              <li>
+                <span class="tip-icon">📐</span>
+                <span>料理は画面の1/3か中央に配置</span>
+              </li>
+            </ul>
+
+            <h3 style="font-size: 14px; font-weight: 700; color: var(--danger); margin: 20px 0 10px;">⚠️ 公開NGポイント</h3>
+            <ul class="ng-list">
+              <li>
+                <span>❌</span>
+                <span>お客様の顔が写り込む写真（必ず確認）</span>
+              </li>
+              <li>
+                <span>❌</span>
+                <span>スタッフの私服・名札が写っている</span>
+              </li>
+              <li>
+                <span>❌</span>
+                <span>テーブルが散らかった状態</span>
+              </li>
+              <li>
+                <span>❌</span>
+                <span>手ブレ・ピンボケ写真</span>
+              </li>
+              <li>
+                <span>❌</span>
+                <span>料理が冷めている・乾燥している状態</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <section class="grid-2 section-gap">
+        <div class="card">
+          <h2 class="section-title">
+            <span class="icon">✏️</span>
+            新規投稿を登録する
+          </h2>
+          <p class="help" style="margin-bottom:20px;">カテゴリを選んで画像をアップロード → AIがキャプションを自動生成します</p>
+
+          <form id="uploadForm">
+            <!-- カテゴリ選択 -->
+            <div style="margin-bottom:20px;">
+              <label style="font-weight:900;font-size:14px;color:var(--brand);margin-bottom:12px;display:block;">
+                カテゴリを選択
+              </label>
+              <div class="category-grid">
+                <label class="category-card selected" id="cat-lunch">
+                  <input type="radio" name="category" value="ランチ" checked />
+                  <span class="cat-emoji">🍽</span>
+                  <span class="cat-name">ランチ</span>
+                  <span class="cat-desc">11:00〜14:30<br>那須野菜ブッフェ＋選べるメイン</span>
+                </label>
+                <label class="category-card" id="cat-dinner">
+                  <input type="radio" name="category" value="ディナー" />
+                  <span class="cat-emoji">🌙</span>
+                  <span class="cat-name">ディナー</span>
+                  <span class="cat-desc">18:00〜21:00<br>洋食単品＆セット・居酒屋バル風</span>
+                </label>
+                <label class="category-card" id="cat-banquet">
+                  <input type="radio" name="category" value="宴会" />
+                  <span class="cat-emoji">🥂</span>
+                  <span class="cat-name">宴会</span>
+                  <span class="cat-desc">各種パーティー・会食<br>プロフェッショナル対応</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- 画像・動画アップロード -->
+            <div id="dropZoneWrapper" style="margin-bottom:18px;">
+              <label style="font-weight:900;font-size:14px;color:var(--brand);margin-bottom:8px;display:block;">
+                📷 画像・動画をアップロード <span style="color:var(--danger);">*</span>
+              </label>
+              <div class="upload-drop-zone" id="dropZone">
+                <span class="upload-icon">📂</span>
+                <p><strong>クリックまたはドラッグ＆ドロップ</strong></p>
+                <p>JPG / PNG / MP4 対応</p>
+                <input id="files-instagram" type="file" accept="image/*,video/*" multiple required
+                       style="position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;" />
+              </div>
+              <div id="filePreview" style="margin-top:10px;display:none;"></div>
+            </div>
+
+            <!-- スタッフメモ -->
+            <div style="margin-bottom:16px;">
+              <label for="ownerComment">✏️ スタッフのひとことメモ（任意）</label>
+              <textarea id="ownerComment" placeholder="例：今日のメインは那須産黒毛和牛のステーキです。ソースは季節のきのこを使いました。"></textarea>
+              <p class="help">このメモをもとにAIがキャプションを生成します。詳しいほど精度が上がります。</p>
+            </div>
+
+            <!-- 撮影場所・日時 -->
+            <div class="grid-2" style="margin-bottom:16px;">
+              <div>
+                <label for="location">📍 撮影場所・シーン（任意）</label>
+                <input id="location" type="text" placeholder="例：個室、テラス、メインダイニング" />
+              </div>
+              <div>
+                <label for="publishAt-instagram">🕐 配信希望日時（任意）</label>
+                <input id="publishAt-instagram" type="datetime-local" />
+                <p class="help">未入力 → AIが最適時間を自動提案</p>
+              </div>
+            </div>
+
+            <!-- NG メモ -->
+            <div style="margin-bottom:20px;">
+              <label for="ngMemo">⚠️ 公開NG・注意事項（任意）</label>
+              <textarea id="ngMemo" style="min-height:60px;"
+                        placeholder="例：本日は特定のお客様の個室のため人物写真は不可、料理名は正式名称で"></textarea>
+            </div>
+
+            <!-- 配信チャネル -->
+            <div style="margin-bottom:20px;">
+              <label style="font-weight:900;font-size:14px;color:var(--brand);margin-bottom:8px;display:block;">
+                📢 配信先チャネル
+              </label>
+              <div style="display:flex; gap:20px; align-items:center; background:var(--soft); padding:10px 14px; border-radius:var(--radius-sm); border:1px solid var(--line);">
+                <label style="display:inline-flex; align-items:center; gap:8px; font-weight:700; font-size:14px; cursor:pointer; margin:0;">
+                  <input type="checkbox" name="channels" value="instagram" checked style="width:auto; height:auto; margin:0; cursor:pointer;" />
+                  <span>Instagram</span>
+                </label>
+                <label style="display:inline-flex; align-items:center; gap:8px; font-weight:700; font-size:14px; cursor:pointer; margin:0;">
+                  <input type="checkbox" name="channels" value="google_business_profile" checked style="width:auto; height:auto; margin:0; cursor:pointer;" />
+                  <span>Googleビジネスプロフィール</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- 公開設定 -->
+            <div style="margin-bottom:20px;">
+              <label for="visibility">🔒 公開方式</label>
+              <select id="visibility">
+                <option value="review">承認後に配信（推奨）</option>
+                <option value="auto_if_safe">安全判定なら自動承認</option>
+              </select>
+            </div>
+
+            <div class="actions">
+              <button type="submit" class="btn-primary">
+                🤖 AIキャプション生成 → 登録
+              </button>
+              <a href="/review.html">
+                <button type="button" class="btn-secondary">📋 承認キューを見る</button>
+              </a>
+            </div>
+            <p id="formMessage" class="help" style="margin-top:12px;"></p>
+          </form>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:18px;">
+          <div class="card">
+            <h2 class="section-title">
+              <span class="icon">📊</span>
+              運用ガイド
+            </h2>
+            <div class="kpis">
+              <div class="kpi">
+                <strong>週3〜5</strong>
+                <span>推奨投稿頻度</span>
+              </div>
+              <div class="kpi">
+                <strong>15分</strong>
+                <span>自動配信バッチ</span>
+              </div>
+              <div class="kpi">
+                <strong>30個</strong>
+                <span>ハッシュタグ上限</span>
+              </div>
+            </div>
+            <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:6px;">
+              <span class="pill pill-gold">🍽 ランチ投稿 → 11時配信</span>
+              <span class="pill pill-gold">🌙 ディナー投稿 → 15時配信</span>
+              <span class="pill pill-gold">🥂 宴会投稿 → 10時配信</span>
+            </div>
+
+            <div class="help-box" style="margin-top:16px; border-top: 1px solid var(--line); padding-top: 16px;">
+              <strong style="color:var(--brand); display:block; margin-bottom:8px;">📝 システムの使い方（3ステップ）</strong>
+              <ol style="margin: 0; padding-left: 20px; font-size: 13px; line-height: 1.6; color: var(--text);">
+                <li style="margin-bottom: 6px;"><strong>カテゴリの選択</strong>: 画面左側の「ランチ / ディナー / 宴会」のカードから、投稿したいカテゴリを選びます。</li>
+                <li style="margin-bottom: 6px;"><strong>画像・動画の追加</strong>: 「画像・動画をアップロード」エリアをクリックしてファイルを選択するか、ファイルを直接ドラッグ＆ドロップします。</li>
+                <li style="margin-bottom: 6px;"><strong>情報の入力と登録</strong>: スタッフメモ（AIがキャプションを作る際のヒント）や配信希望日時を入力し、<strong>「🤖 AIキャプション生成 → 登録」</strong>ボタンを押します。</li>
+              </ol>
+              <div style="margin-top:12px; font-size:12px; color:var(--muted); line-height:1.5; background:var(--soft); padding:10px; border-radius:6px;">
+                ✨ <strong>AIがキャプションを自動作成</strong>: 登録後、AIが画像とメモを分析して最適なハッシュタグ付きキャプションを作り、下書き（承認キュー）に保存します。<br>
+                📢 <strong>承認と自動配信</strong>: 管理者が「📋 承認キュー」画面で確認し、「承認」ボタンを押すと、予定日時に自動でInstagramに配信されます。
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 那須ミッドシティホテル レストラン オールヴォワール Instagram配信システム<br>
+      Powered by Google Gemini AI × Firebase × Netlify</p>
+    </footer>
+
+    <script src="/runtime-config.js"></script>
+    <script type="module" src="/firebase-init.js"></script>
+    <script type="module" src="/index.js"></script>
+  </body>
+</html>
